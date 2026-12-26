@@ -1,0 +1,5 @@
+{
+  "version": "1.0.1",
+  "download_url": "https://github.com/Lander2007/zktime-portal-updates/releases/latest/download/ZKTimePortal.exe",
+  "notes": "إصلاح حساب مدة C/Out من آخر C/In + تفعيل WAL mode لمنع اختفاء البيانات + قائمة موظفين للبصمة اليدوية + Auto-Update"
+}
